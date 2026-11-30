@@ -1,0 +1,10 @@
+.build/
+.DS_Store
+*.app/
+dist/
+build/
+CLAUDE.md
+PASSATION_*.md
+maquettes/
+Icon?
+*.dSYM
