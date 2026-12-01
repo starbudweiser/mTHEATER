@@ -23,16 +23,18 @@ enum SandFlatTheme {
     // Couleurs de Socle (30/11/2026) : clair sable, sombre neutre sans teinte brune.
     static let bgNS             = dynNS(0xECE3D0, 0x131316)
     static let windowBackground = Color(nsColor: bgNS)
+    /// Barre du haut et colonne de navigation : surface claire du sable ; le sombre garde le fond.
+    static let chrome           = dyn(0xF7F1E3, 0x131316)
     static let panelNS          = dynNS(0xF7F1E3, 0x232327)
     static let panelSurface     = Color(nsColor: panelNS)
     static let subSurface       = dyn(0xE1D6BD, 0x2C2C31)
     static let inputSurface     = dyn(0xE1D6BD, 0x1C1C1F)
     static let rowAlternate     = dyn(0xF2EADA, 0x1C1C1F)
-    static let rowHover         = dyn(0xD8CBAD, 0x2C2C31)
+    static let rowHover         = dyn(0xE6DBC0, 0x2C2C31)
 
-    static let borderNS         = dynNS(0xD3C8B1, 0x303035)
+    static let borderNS         = dynNS(0xD6C9AB, 0x303035)
     static let border           = Color(nsColor: borderNS)
-    static let borderSubtle     = dyn(0xDFD5C0, 0x28282D)
+    static let borderSubtle     = dyn(0xE3D9C1, 0x28282D)
 
     static let textPrimaryNS    = dynNS(0x2B2619, 0xF5F5F7)
     static let textPrimary      = Color(nsColor: textPrimaryNS)
@@ -41,14 +43,18 @@ enum SandFlatTheme {
     static let textMuted        = dyn(0x6E644D, 0x85858C)
 
     // Accent validé : Velours Pastel (non flashy, mat)
-    static let accentNS         = dynNS(0x9C5358, 0xAD6368)
+    /// Lettre « m » du nom : couleur de la marque.
+    static let brandNS          = dynNS(0x9C5358, 0xAD6368)
+    static let brand            = Color(nsColor: brandNS)
+    /// Accent : bleu Socle sur le sable (règle « Clair sable »), inchangé en sombre.
+    static let accentNS         = dynNS(0x0369A1, 0xAD6368)
     static let accent           = Color(nsColor: accentNS)
     static let onAccent         = Color.white
-    static let accentSoft       = dyn(0xEBD6CB, 0x2D2022)
+    static let accentSoft       = dyn(0xE1D6BD, 0x2D2022)
 
-    static let success          = dyn(0x2F6B45, 0x4AA86D)
-    static let warning          = dyn(0x76520F, 0xCC9845)
-    static let danger           = dyn(0x96433C, 0xC7665E)
+    static let success          = dyn(0x276038, 0x4AA86D)
+    static let warning          = dyn(0x764B06, 0xCC9845)
+    static let danger           = dyn(0x9E2C1B, 0xC7665E)
 
     static let cornerRadius: CGFloat = 8
 }
@@ -70,7 +76,7 @@ struct BrandWordmark: View {
     var size: CGFloat = 15
 
     var body: some View {
-        (Text("m").foregroundStyle(SandFlatTheme.accent) + Text("THEATER").foregroundStyle(SandFlatTheme.textPrimary))
+        (Text("m").foregroundStyle(SandFlatTheme.brand) + Text("THEATER").foregroundStyle(SandFlatTheme.textPrimary))
             .font(.system(size: size, weight: .bold))
     }
 }

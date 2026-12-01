@@ -132,7 +132,7 @@ struct ContentView: View {
         .padding(.trailing, 14)
         .frame(height: 52)
         .frame(maxWidth: .infinity)
-        .background(SandFlatTheme.windowBackground)
+        .background(SandFlatTheme.chrome)
     }
 
     private var segmentedKindFilter: some View {
@@ -324,7 +324,7 @@ struct ContentView: View {
         }
         .padding(10)
         .frame(width: 212)
-        .background(SandFlatTheme.windowBackground)
+        .background(SandFlatTheme.chrome, ignoresSafeAreaEdges: [])
     }
 
     // Colonnes Liste Chronologique + Fiche Détaillée

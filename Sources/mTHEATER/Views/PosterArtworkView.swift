@@ -11,11 +11,8 @@ struct PosterArtworkView: View {
         item.bundle(for: language)
     }
 
-    private var gradientColors: [Color] {
-        let hexes = item.accentPairHex
-        let c1 = Color(hex: hexes.first ?? "#7D4349")
-        let c2 = Color(hex: hexes.last ?? "#231416")
-        return [c1, c2]
+    private var fallbackColor: Color {
+        Color(hex: item.accentPairHex.first ?? "#7D4349")
     }
 
     var body: some View {
@@ -72,7 +69,7 @@ struct PosterArtworkView: View {
 
     private var fallbackPoster: some View {
         ZStack {
-            LinearGradient(colors: gradientColors, startPoint: .topLeading, endPoint: .bottomTrailing)
+            fallbackColor
             if compact {
                 Image(systemName: item.kind == .movie ? "film" : "tv")
                     .font(.system(size: 15, weight: .semibold))

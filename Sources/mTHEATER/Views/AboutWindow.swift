@@ -57,7 +57,7 @@ enum About {
         while true {
             let found = (text as NSString).range(of: "mTHEATER", options: [], range: search)
             if found.location == NSNotFound { break }
-            string.addAttribute(.foregroundColor, value: SandFlatTheme.accentNS, range: NSRange(location: found.location, length: 1))
+            string.addAttribute(.foregroundColor, value: SandFlatTheme.brandNS, range: NSRange(location: found.location, length: 1))
             let next = found.location + found.length
             search = NSRange(location: next, length: string.length - next)
         }
