@@ -49,7 +49,7 @@ for lang in fr en it es; do
   [ -z "${DEV:-}" ] || rm -f "$APP/Contents/Resources/${lang}.lproj/Localizable.strings"
 done
 
-SIGN="/Volumes/SKYRIM/TOOLS/MAC/_tools/sign_app.sh"
+SIGN="/Volumes/OWC 6To/TAF/DEV/_TOOLS/sign_app.sh"
 if [ -x "$SIGN" ]; then
   "$SIGN" "$APP"
 else

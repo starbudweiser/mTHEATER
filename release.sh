@@ -16,7 +16,7 @@ git fetch -q origin main
 swift test
 NO_INSTALL=1 ./build_app.sh
 rm -rf "$DIST"
-DIST="$DIST" /Volumes/SKYRIM/TOOLS/MAC/_tools/notarize_app.sh mTHEATER.app
+DIST="$DIST" "/Volumes/OWC 6To/TAF/DEV/_TOOLS/notarize_app.sh" mTHEATER.app
 ASSET="mTHEATER-$VERSION-macOS.zip"
 mv "$DIST/mTHEATER.zip" "$DIST/$ASSET"
 (cd "$DIST" && shasum -a 256 "$ASSET" > "$ASSET.sha256")
