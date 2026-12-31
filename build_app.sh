@@ -43,6 +43,9 @@ if [ -n "${DEV:-}" ]; then
   /usr/libexec/PlistBuddy -c "Set :CFBundleIdentifier fr.stephan.mtheater.dev" -c "Set :CFBundleName mTHEATER Dev" -c "Set :CFBundleDisplayName mTHEATER Dev" "$APP/Contents/Info.plist"
 fi
 cp assets/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
+# Le catalogue garde le fond coloré quand macOS affiche les icônes en sombre (l'icns seul passe au noir).
+[ -f assets/compile/Assets.car ] || ./assets/make_car.sh
+cp assets/compile/Assets.car "$APP/Contents/Resources/"
 for lang in fr en it es; do
   cp -R "Resources/${lang}.lproj" "$APP/Contents/Resources/"
   # La version de développement garde son propre nom.

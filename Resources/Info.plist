@@ -10,6 +10,8 @@
 	<string>mTHEATER</string>
 	<key>CFBundleIconFile</key>
 	<string>AppIcon</string>
+	<key>CFBundleIconName</key>
+	<string>AppIcon</string>
 	<key>CFBundleIdentifier</key>
 	<string>fr.stephan.mtheater</string>
 	<key>CFBundleInfoDictionaryVersion</key>
